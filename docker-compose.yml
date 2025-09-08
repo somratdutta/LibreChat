@@ -70,3 +70,4 @@ services:
 
 volumes:
   pgdata2:
+  clickhouse_data:
